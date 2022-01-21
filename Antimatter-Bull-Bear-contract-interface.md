@@ -8,12 +8,24 @@ The **createOption** function
 | --- | ----------- |
 | underlying | Target Asset: which is the asset you want to create option for |
 | currency | Stable Coin: which acts as the value peg to the target asset. In theory it works with any stable coins. |
-| priceFloor | which is the highest price that an option will remain effective and is also the strike price  |
-| priceCap | Which is the lowest price that an option will remain effective and is also the strike price of the call option. |
+| priceFloor |Which is the lowest price that an option will remain effective and is also the strike price of the call option  |
+| priceCap |  which is the highest price that an option will remain effective and is also the strike price |
 
 `createOption(address underlying, address currency, uint priceFloor, uint priceCap) `
 
+ ## get call/put information
 
+The **calls** and **puts** function for getting information of Call Option or Put Option
+
+| Params | Description |
+| --- | ----------- |
+| underlying | Cryptocurrency |
+| currency   | Stable coin |
+| priceFloor   | Price Floor of Option |
+| priceCap   | Price Ceiling of Option |
+
+`mapping(address => mapping(address => mapping(uint => mapping(uint => address)))) public calls;  `
+`mapping(address => mapping(address => mapping(uint => mapping(uint => address)))) public puts;`
 
 ##  buy/sell a Call Option or Put Option
 
