@@ -13,6 +13,8 @@ The **createOption** function
 
 `createOption(address underlying, address currency, uint priceFloor, uint priceCap) `
 
+
+
 ##  buy/sell a Call Option or Put Option
 
 The **swap** function for buying/selling a Call Option or Put Option
@@ -30,6 +32,8 @@ The **swap** function for buying/selling a Call Option or Put Option
 | data   | The call data (encoded using abi.encode or one of its variants). |
 
 `swap(address underlying, address currency, uint priceFloor, uint priceCap, int dCall, int dPut, int undMax, int curMax, bytes memory data)`
+
+
 
 The **calcDeltaWithFeeAndSlippage**  function for calculating this Option’s profit/loss
 
