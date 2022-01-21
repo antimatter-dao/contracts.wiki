@@ -45,7 +45,7 @@ The **swap** function for buying/selling a Call Option or Put Option
 
 `swap(address underlying, address currency, uint priceFloor, uint priceCap, int dCall, int dPut, int undMax, int curMax, bytes memory data)`
 
-
+## calculate option issuance and price
 
 The **calcDeltaWithFeeAndSlippage**  function for calculating this Option’s profit/loss
 
