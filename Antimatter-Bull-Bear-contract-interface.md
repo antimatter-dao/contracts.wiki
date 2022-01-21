@@ -6,10 +6,10 @@ The **createOption** function
 
 | Params | Description |
 | --- | ----------- |
-| underlying | Target Asset: which is the asset you want to create option for |
-| currency | Stable Coin: which acts as the value peg to the target asset. In theory it works with any stable coins. |
-| priceFloor |Which is the lowest price that an option will remain effective and is also the strike price of the call option  |
-| priceCap |  which is the highest price that an option will remain effective and is also the strike price |
+| underlying | Target Asset: the asset you want to create option for |
+| currency | Stable Coin:  the value peg to the target asset. In theory it works with any stable coins. |
+| priceFloor | the lowest price that an option will remain effective and is also the strike price of the call option  |
+| priceCap |   the highest price that an option will remain effective and is also the strike price |
 
 `createOption(address underlying, address currency, uint priceFloor, uint priceCap) `
 
