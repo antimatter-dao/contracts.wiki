@@ -39,8 +39,8 @@ The **calcDeltaWithFeeAndSlippage**  function for calculating this Option’s pr
 | priceCap   | Price Ceiling of Option |
 | totalCall   | Bull Issuance |
 | totalPut   | Bear Issuance |
-| dCall   | |
-| dPut   |  |
-| slippage   |  |
+| dCall   | Amount of bear option |
+| dPut   | Amount of bull option |
+| slippage   | Slippage |
 
 `calcDeltaWithFeeAndSlippage(uint priceFloor, uint priceCap, uint totalCall, uint totalPut, int dCall, int dPut, uint slippage)`
