@@ -1,5 +1,18 @@
 ## Antimatter factory contract
 
+## create an Option
+
+The **createOption** funciton 
+
+| Params | Description |
+| --- | ----------- |
+| underlying | Target Asset: which is the asset you want to create option for |
+| currency | Stable Coin: which acts as the value peg to the target asset. In theory it works with any stable coins. |
+| priceFloor | which is the highest price that an option will remain effective and is also the strike price  |
+| priceCap | Which is the lowest price that an option will remain effective and is also the strike price of the call option. |
+
+`createOption(address underlying, address currency, uint priceFloor, uint priceCap) `
+
 ##  buy/sell a Call Option or Put Option
 
 The **swap** function for buying/selling a Call Option or Put Option
