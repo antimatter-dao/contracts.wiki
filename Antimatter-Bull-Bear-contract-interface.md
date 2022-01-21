@@ -2,7 +2,7 @@
 
 ## create an Option
 
-The **createOption** funciton 
+The **createOption** function
 
 | Params | Description |
 | --- | ----------- |
